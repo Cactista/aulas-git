@@ -1,0 +1,29 @@
+# iniciar repositorio git
+```
+git init
+```
+
+# configuraçoes iniciais
+```
+git config --global user.name "Nome"
+git config --global user.email "Email"
+```
+
+# adicionar mudanças no pacote
+```
+git add .
+```
+# fechar o pacote e salvar no historico
+```
+git commit -m "Mensagem"
+```
+
+# verificar status do repositorio
+```
+git status
+```
+
+# mostrar historico de commits
+```
+git log
+```
