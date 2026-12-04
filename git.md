@@ -27,3 +27,18 @@ git status
 ```
 git log
 ```
+
+# vinculular repositorio online
+```
+git remote add origin <Link>
+```
+
+# verificar vinculo repositorio online
+```
+git remote -v
+```
+
+# atualizar vinculo com repositorio online
+```
+git remote set-url origin <Link>
+```
