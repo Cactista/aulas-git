@@ -11,3 +11,7 @@
 - [ ] testei localmente
 - [ ] atualizei minha branch com a master
 - [ ] não subi arquivos que deveriam estar no .gitignore
+
+# issues relacionadas
+
+Closes #
