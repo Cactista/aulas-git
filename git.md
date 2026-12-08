@@ -63,3 +63,17 @@ git push --set-upstream origin <nome da branch>
 git clone <link>
 ```
 
+# criar nova Branch
+```
+git branch <nome da branch>
+```
+
+# listar Branches
+```
+git branch 
+```
+
+# trocar branch
+```
+git checkout <nome da branch>
+```
